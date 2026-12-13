@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><script src="https://myhub.ia.br/canvas-vendor/tailwind.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{--bg:#050F16;--cy:#00ADD7;--teal:#207898;--lt:#F3F6F9;--gr:#3D3D3D}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#02080c;display:flex;flex-direction:column;align-items:center;gap:2vw;padding:2vw 0;
+    font-family:'Poppins Light','Poppins','Century Gothic',sans-serif;font-weight:300;color:var(--lt)}
+  .slide{width:min(96vw,1280px);aspect-ratio:16/9;container-type:size;position:relative;overflow:hidden;
+    background:var(--bg);border-radius:8px;border:1px solid #0d2230}
+  .in{position:absolute;inset:0;padding:6cqw 6cqw 7cqw;display:flex;flex-direction:column;justify-content:center;gap:2cqw}
+  h1,h2,h3,.kick,th{font-family:'Futura Md BT','Jost','Century Gothic',sans-serif;font-weight:700}
+  .kick{font-size:1.1cqw;letter-spacing:.35cqw;text-transform:uppercase;color:var(--cy)}
+  h1{font-size:5.6cqw;line-height:1.1}
+  h2{font-size:3.8cqw;line-height:1.15}
+  h3{font-size:1.9cqw;margin-bottom:.6cqw}
+  p,li{font-size:1.5cqw;line-height:1.55}
+  .sub{font-size:1.9cqw;color:#c3ced6}
+  .cy{color:var(--cy)}
+  .grid{display:grid;gap:1.6cqw}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g2{grid-template-columns:1fr 1fr}
+  .card{background:rgba(243,246,249,.05);border:1px solid var(--gr);border-top:.3cqw solid var(--cy);border-radius:.8cqw;padding:1.8cqw}
+  .card p{color:#c3ced6;font-size:1.3cqw}
+  .num{font-family:'Futura Md BT','Jost',sans-serif;font-weight:700;font-size:3cqw;color:var(--cy);line-height:1}
+  .foot{position:absolute;left:6cqw;right:6cqw;bottom:2.2cqw;display:flex;justify-content:space-between;align-items:center}
+  .foot img{height:2cqw}
+  .foot span{font-size:1.1cqw;color:#7d8d99}
+  table{width:100%;border-collapse:collapse}
+  th{font-size:1.2cqw;text-align:left;text-transform:uppercase;letter-spacing:.15cqw;color:var(--cy);padding:1cqw 1.2cqw;border-bottom:1px solid var(--teal)}
+  td{font-size:1.4cqw;padding:1cqw 1.2cqw;border-bottom:1px solid #16303f}
+  td.price{font-family:'Futura Md BT','Jost',sans-serif;font-weight:700;color:var(--cy);font-size:1.7cqw;white-space:nowrap}
+  .ph{border:.2cqw dashed var(--teal);border-radius:.8cqw;display:flex;align-items:center;justify-content:center;text-align:center;
+    color:#7d8d99;font-size:1.3cqw;padding:1.5cqw;background:rgba(32,120,152,.08);height:29cqw;aspect-ratio:9/16;justify-self:center;flex-shrink:0;overflow:hidden}
+  .phs{display:flex;gap:2cqw;justify-content:center}
+  .ph img,.ph video{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+  .ph:has(img){padding:0;border-style:solid;border-color:var(--teal)}
+  .badge{display:inline-block;background:var(--cy);color:var(--bg);font-family:'Futura Md BT','Jost',sans-serif;font-weight:700;
+    font-size:1.1cqw;padding:.4cqw 1.1cqw;border-radius:5cqw;letter-spacing:.1cqw;width:max-content}
+  .glow{position:absolute;right:-12cqw;top:-18cqw;width:55cqw;height:55cqw;border-radius:50%;
+    background:radial-gradient(circle,rgba(0,173,215,.25),transparent 65%)}
+  .wm{position:absolute;right:5cqw;bottom:6cqw;height:34cqw;opacity:.1}
+  ul{padding-left:2cqw;display:flex;flex-direction:column;gap:.8cqw}
+  li::marker{color:var(--cy)}
+  .vs td:first-child{color:#7d8d99;width:16%}
+  .vs td:nth-child(3){color:var(--lt)}
+  .vs td:nth-child(2){color:#9aa8b3}
+</style>
+</head>
+<body>
+
+<!-- 1 CAPA -->
+<section class="slide">
+  <div class="glow"></div>
+  <img class="wm" src="LOGO_03.png" alt="">
+  <div class="in">
+    <img src="LOGO_01.png" alt="Impulse Studio" style="height:9cqw;width:max-content;margin-bottom:3cqw">
+    <span class="kick">Apresentação comercial</span>
+    <h1>Tecnologia que <span class="cy">impulsiona</span> negócios.</h1>
+    <p class="sub">Sites, sistemas web e cardápios online personalizáveis.</p>
+  </div>
+</section>
+
+<!-- 2 QUEM SOMOS -->
+<section class="slide">
+  <div class="in">
+    <span class="kick">Quem somos</span>
+    <h2>Resolvemos os problemas tecnológicos da sua empresa</h2>
+    <p class="sub" style="max-width:75cqw">A Impulse Studio é um estúdio de tecnologia. Criamos soluções digitais sob medida para empresas que querem se destacar, atender melhor e trabalhar com mais organização.</p>
+    <div class="grid g3" style="margin-top:1cqw">
+      <div class="card"><h3>Sites</h3><p>Presença online bonita e profissional para a sua marca.</p></div>
+      <div class="card"><h3>Sistemas web</h3><p>Sob medida para organizar e automatizar a rotina.</p></div>
+      <div class="card"><h3>Cardápios online</h3><p>Com o visual e as funções que o seu negócio precisa.</p></div>
+    </div>
+  </div>
+  <div class="foot"><img src="LOGO_05.png" alt="Impulse Studio"><span>02 / 11</span></div>
+</section>
+
+<!-- 3 CENÁRIO -->
+<section class="slide">
+  <div class="in">
+    <span class="kick">O cenário</span>
+    <h2>O que as plataformas prontas oferecem hoje</h2>
+    <p class="sub">Você assina, usa o que vem pronto e fica com isso.</p>
+    <div class="grid g3" style="margin-top:1cqw">
+      <div class="card"><h3>Modelos fixos</h3><p>O visual e as funções já vêm definidos pela plataforma.</p></div>
+      <div class="card"><h3>Pouca personalização</h3><p>Ajustes além do que o modelo permite normalmente não são possíveis.</p></div>
+      <div class="card"><h3>Marca sem identidade própria</h3><p>O resultado se parece com o de outras empresas que usam a mesma plataforma.</p></div>
+    </div>
+  </div>
+  <div class="foot"><img src="LOGO_05.png" alt="Impulse Studio"><span>03 / 11</span></div>
+</section>
+
+<!-- 4 DIFERENCIAL -->
+<section class="slide">
+  <div class="in">
+    <span class="kick">Nosso diferencial</span>
+    <h2>Personalizável. Mutável. <span class="cy">Do seu jeito.</span></h2>
+    <table class="vs">
+      <tr><th></th><th>Plataforma pronta</th><th>Impulse Studio</th></tr>
+      <tr><td>Visual</td><td>Modelos fixos</td><td>Criado com a identidade da sua marca</td></tr>
+      <tr><td>Mudanças</td><td>Limitadas ao que a plataforma oferece</td><td>Ajustadas conforme a sua necessidade</td></tr>
+      <tr><td>Funções</td><td>As mesmas para todos os clientes</td><td>Definidas junto com você</td></tr>
+      <tr><td>Resultado</td><td>Parecido com o de outras empresas</td><td>Único, com a cara do seu negócio</td></tr>
+    </table>
+    <p style="color:#c3ced6">Criamos o que você imagina e mostramos, com transparência, o que é possível fazer.</p>
+  </div>
+  <div class="foot"><img src="LOGO_05.png" alt="Impulse Studio"><span>04 / 11</span></div>
+</section>
+
+<!-- 5 SERVIÇOS -->
+<section class="slide">
+  <div class="in">
+    <span class="kick">O que fazemos</span>
+    <h2>Soluções digitais feitas para o seu negócio</h2>
+    <div class="grid g4" style="margin-top:1cqw">
+      <div class="card"><h3>Landing pages</h3><p>Uma página focada em um serviço, que leva o visitante a entrar em contato.</p></div>
+      <div class="card"><h3>Sites de agendamento</h3><p>Serviços, agendamento pelo WhatsApp e painel do profissional.</p></div>
+      <div class="card"><h3>Cardápios online</h3><p>Categorias, fotos, preços e pedido pelo WhatsApp.</p></div>
+      <div class="card"><h3>Sistemas web</h3><p>Sob medida, para organizar e automatizar a rotina da empresa.</p></div>
+    </div>
+    <p style="color:#c3ced6">Tudo é personalizável: criamos de acordo com o que o cliente quer.</p>
+  </div>
+  <div class="foot"><img src="LOGO_05.png" alt="Impulse Studio"><span>05 / 11</span></div>
+</section>
+
+<!-- 6 CASE 01 -->
+<section class="slide">
+  <div class="in">
+    <span class="kick">Portfólio · Case 01</span>
+    <h2>Landing page de licitação</h2>
+    <div class="grid g2" style="align-items:center">
+      <ul>
+        <li>Apresenta o serviço da empresa</li>
+        <li>Leva o visitante a um formulário</li>
+        <li>O formulário chega direto ao e-mail da empresa</li>
+      </ul>
+      <div class="ph"><img src="landing page.jpeg" alt="Landing page"></div>
+    </div>
+  </div>
+  <div class="foot"><img src="LOGO_05.png" alt="Impulse Studio"><span>06 / 11</span></div>
+</section>
+
+<!-- 7 CASE 02 -->
+<section class="slide">
+  <div class="in">
+    <span class="kick">Portfólio · Case 02</span>
+    <h2>Site de agendamento</h2>
+    <div class="grid g2" style="align-items:center">
+      <ul>
+        <li>Página de serviços</li>
+        <li>Página de agendamento que leva o cliente ao WhatsApp</li>
+        <li>Painel da profissional para gerenciar os agendamentos</li>
+      </ul>
+      <div class="phs"><div class="ph"><img src="site.jpeg" alt="Site de agendamento"></div><div class="ph"><img src="painel.jpeg"></div></div>
+    </div>
+  </div>
+  <div class="foot"><img src="LOGO_05.png" alt="Impulse Studio"><span>07 / 11</span></div>
+</section>
+
+<!-- 8 PROCESSO -->
+<section class="slide">
+  <div class="in">
+    <span class="kick">Como trabalhamos</span>
+    <h2>Do desafio à solução em quatro etapas</h2>
+    <div class="grid g4" style="margin-top:1cqw">
+      <div class="card"><div class="num">01</div><h3 style="margin-top:1cqw">Entender</h3><p>Conversamos para conhecer o seu negócio e o desafio a resolver.</p></div>
+      <div class="card"><div class="num">02</div><h3 style="margin-top:1cqw">Planejar</h3><p>Definimos o que será feito e avaliamos o que é possível.</p></div>
+      <div class="card"><div class="num">03</div><h3 style="margin-top:1cqw">Desenvolver</h3><p>Criamos a solução do jeito que você imaginou.</p></div>
+      <div class="card"><div class="num">04</div><h3 style="margin-top:1cqw">Acompanhar</h3><p>Damos suporte para ajustar e evoluir o que foi entregue.</p></div>
+    </div>
+    <p style="color:#c3ced6">Se algo não for viável, mostramos com transparência antes de começar.</p>
+  </div>
+  <div class="foot"><img src="LOGO_05.png" alt="Impulse Studio"><span>08 / 11</span></div>
+</section>
+
+<!-- 9 PACOTES -->
+<section class="slide">
+  <div class="in" style="gap:1.4cqw">
+    <span class="kick">Pacotes</span>
+    <div style="display:flex;align-items:center;gap:2cqw"><h2>Soluções para cada momento</h2><span class="badge">PREÇO DE LANÇAMENTO</span></div>
+    <table>
+      <tr><th>Pacote</th><th>Prazo médio</th><th>Revisões</th><th>A partir de</th></tr>
+      <tr><td>Landing page</td><td>5 a 7 dias úteis</td><td>2 rodadas</td><td class="price">R$ 310</td></tr>
+      <tr><td>Cardápio online</td><td>5 a 7 dias úteis</td><td>2 rodadas</td><td class="price">R$ 350</td></tr>
+      <tr><td>Site institucional (até 5 páginas)</td><td>1 a 2 semanas</td><td>2 rodadas</td><td class="price">R$ 410</td></tr>
+      <tr><td>Site de agendamento com painel</td><td>1 a 2 semanas</td><td>3 rodadas</td><td class="price">R$ 520</td></tr>
+      <tr><td>Sistema web sob medida</td><td>Definido no orçamento</td><td>3 por etapa</td><td class="price">R$ 1.200</td></tr>
+    </table>
+    <p style="color:#9aa8b3;font-size:1.2cqw">O valor final sai da proposta, depois do briefing. Adicionais disponíveis: página extra, painel de edição, redação de textos e identidade visual.</p>
+  </div>
+  <div class="foot"><img src="LOGO_05.png" alt="Impulse Studio"><span>09 / 11</span></div>
+</section>
+
+<!-- 10 SUPORTE -->
+<section class="slide">
+  <div class="in">
+    <span class="kick">Suporte mensal</span>
+    <h2>Seu site cuidado todo mês, com domínio e hospedagem incluídos</h2>
+    <div class="grid g2" style="margin-top:.6cqw">
+      <div class="card">
+        <h3>Essencial</h3>
+        <div class="num">R$ 100<span style="font-size:1.4cqw;color:#9aa8b3;font-weight:300"> /mês</span></div>
+        <p style="margin-top:1cqw">1 h de ajustes · indicado para landing page e cardápio</p>
+        <p>Domínio, hospedagem, monitoramento, backup e correção de falhas.</p>
+      </div>
+      <div class="card">
+        <h3>Completo</h3>
+        <div class="num">R$ 160<span style="font-size:1.4cqw;color:#9aa8b3;font-weight:300"> /mês</span></div>
+        <p style="margin-top:1cqw">2 h de ajustes · indicado para site de agendamento</p>
+        <p>Tudo do Essencial, atualização de conteúdo e atendimento prioritário no WhatsApp.</p>
+      </div>
+    </div>
+    <p style="color:#9aa8b3;font-size:1.2cqw">As horas de ajustes não usadas no mês não acumulam.</p>
+  </div>
+  <div class="foot"><img src="LOGO_05.png" alt="Impulse Studio"><span>10 / 11</span></div>
+</section>
+
+<!-- 11 CONTATO -->
+<section class="slide">
+  <div class="glow"></div>
+  <div class="in" style="align-items:flex-start">
+    <span class="kick">Próximo passo</span>
+    <h1>Vamos impulsionar<br>o seu <span class="cy">negócio?</span></h1>
+    <p class="sub" style="max-width:60cqw">Conte o que a sua empresa precisa. Avaliamos juntos o que dá para fazer e criamos uma solução sob medida.</p>
+    <div style="margin-top:1.5cqw">
+      <p style="font-size:1.9cqw"><span class="cy">WhatsApp</span> &nbsp;(87) 98847-0124</p>
+      <p style="font-size:1.9cqw"><span class="cy">E-mail</span> &nbsp;jeansilva20042019@gmail.com</p>
+    </div>
+  </div>
+  <img src="LOGO_03.png" alt="Impulse Studio" style="position:absolute;right:6cqw;bottom:6cqw;height:11cqw">
+</section>
+
+<script>
+  const slides=[...document.querySelectorAll('.slide')];
+  let i=0;
+  document.addEventListener('keydown',e=>{
+    if(['ArrowRight','ArrowDown','PageDown',' '].includes(e.key)){i=Math.min(i+1,slides.length-1)}
+    else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){i=Math.max(i-1,0)}
+    else return;
+    e.preventDefault();
+    slides[i].scrollIntoView({behavior:'smooth',block:'center'});
+  });
+</script>
+</body>
+</html>
